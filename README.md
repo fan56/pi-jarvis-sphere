@@ -151,3 +151,7 @@ Shape order is randomized but never repeats the same shape twice in a row.
 ## 📜 Changelog
 
 See [CHANGELOG.md](CHANGELOG.md) for the full version history.
+
+## License
+
+Licensed under the [Apache 2.0-NC License](./LICENSE) (identifier: LicenseRef-Apache-2.0-NC; NC = No Claude, not Non-Commercial). Source-available, not OSI-approved open source. The license text comes from [try-works/apachenc](https://github.com/try-works/apachenc) with its optional automated-agent notice removed. Copyright 2026 fan56.
