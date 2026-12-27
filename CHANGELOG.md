@@ -5,11 +5,14 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [1.3.0] - 2026-12-27
 
 ### Changed
 
 - Switch license from MIT to Apache 2.0-NC (source-available, No Claude exclusion; see LICENSE).
+- **Compatibility**: devDependency `@earendil-works/pi-tui` `"*"` -> `"^1.12.0"`,
+  and the lockfile host closure moved from 0.87.0 to pi 1.12.0 so CI (`npm ci`)
+  verifies against pi 1.12.0. No behavior change.
 
 ## [1.2.1] - 2026-08-13
 
